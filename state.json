@@ -1,8 +1,7 @@
 {
- "CENT@UNI | Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche | 17/12/2026": "11/12/2026 | --- | POSTI ESAURITI",
- "CENT@UNI | Universita' degli studi di Messina | 17/12/2026": "11/12/2026 | --- | POSTI ESAURITI",
- "CENT@CASA | Sapienza Università di Roma | 17/12/2026": "11/12/2026 | --- | POSTI ESAURITI",
- "CENT@CASA | Politecnico di Milano | 17/12/2026": "11/12/2026 | --- | POSTI ESAURITI",
- "CENT@CASA | Sapienza Università di Roma | 12/01/2027": "06/01/2027 | --- | POSTI ESAURITI",
- "CENT@UNI | Politecnico di Torino | 12/01/2027": "06/01/2027 | --- | POSTI ESAURITI"
+ "rows": {
+  "CENT@CASA | Sapienza Università di Roma | 12/01/2027": "deadline 06/01/2027 | seats --- | POSTI ESAURITI",
+  "CENT@UNI | Politecnico di Torino | 12/01/2027": "deadline 06/01/2027 | seats --- | POSTI ESAURITI"
+ },
+ "down": false
 }
